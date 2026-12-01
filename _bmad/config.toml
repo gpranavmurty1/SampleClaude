@@ -1,0 +1,11 @@
+[core]
+project_name = "Claude Skills"
+
+[modules.core-tools]
+design_system = ""
+
+[modules.creative]
+record_folder = "{project-root}/creative"
+
+[modules.method]
+repo_topology = "monorepo"
